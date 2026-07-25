@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Anushree Dixit — Software Engineer</title>
+<meta name="description" content="Anushree Dixit — Computer Science engineer building data pipelines, agentic AI, and spatial computing systems." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav class="nav" id="nav">
+  <a href="#top" class="nav-mark">AD<span class="dot">.</span></a>
+  <div class="nav-links">
+    <a href="#about"><span class="idx">01</span>About</a>
+    <a href="#experience"><span class="idx">02</span>Experience</a>
+    <a href="#projects"><span class="idx">03</span>Projects</a>
+    <a href="#skills"><span class="idx">04</span>Skills</a>
+    <a href="#contact"><span class="idx">05</span>Contact</a>
+  </div>
+  <a href="mailto:anushreedixit16@gmail.com" class="nav-cta magnetic">Get in touch</a>
+  <span class="nav-pill"><span class="nav-pill-dot"></span>Open for freelance</span>
+  <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+    <canvas id="scan-canvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow mono">// OPEN FOR FREELANCE — BENGALURU, IN</p>
+      <h1 class="hero-title">
+        Anushree<br/>
+        <span class="grad">Dixit</span><span class="cursor-blink">_</span>
+      </h1>
+      <p class="hero-sub">
+        I design and build AI-powered products — iOS apps, agentic systems,
+        and full-stack web platforms. Currently taking on select freelance
+        and client work.
+      </p>
+      <div class="hero-meta mono">
+        <span>B.TECH CSE · SRM IST · 2027</span>
+        <span class="sep">/</span>
+        <span>CGPA 9.1</span>
+        <span class="sep">/</span>
+        <span>AI · IOS · WEB</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary magnetic">See my work</a>
+        <a href="#contact" class="btn btn-ghost magnetic">Start a project</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll mono">
+      <span>SCROLL</span>
+      <div class="scroll-line"><div class="scroll-line-fill"></div></div>
+    </div>
+
+    <div class="hero-coords mono" id="heroCoords">X:0000 Y:0000 Z:0000</div>
+  </section>
+
+  <div class="marquee">
+    <div class="marquee-track">
+      <span class="marquee-item"><span class="grad-dot"></span>OPEN FOR FREELANCE</span>
+      <span class="marquee-item is-muted">AI PRODUCTS</span>
+      <span class="marquee-item"><span class="grad-dot"></span>iOS &amp; SWIFT</span>
+      <span class="marquee-item is-muted">FULL-STACK WEB</span>
+      <span class="marquee-item"><span class="grad-dot"></span>AGENTIC AI</span>
+      <span class="marquee-item is-muted">PYTHON &amp; ML</span>
+      <span class="marquee-item"><span class="grad-dot"></span>LET'S BUILD SOMETHING</span>
+      <span class="marquee-item"><span class="grad-dot"></span>OPEN FOR FREELANCE</span>
+      <span class="marquee-item is-muted">AI PRODUCTS</span>
+      <span class="marquee-item"><span class="grad-dot"></span>iOS &amp; SWIFT</span>
+      <span class="marquee-item is-muted">FULL-STACK WEB</span>
+      <span class="marquee-item"><span class="grad-dot"></span>AGENTIC AI</span>
+      <span class="marquee-item is-muted">PYTHON &amp; ML</span>
+      <span class="marquee-item"><span class="grad-dot"></span>LET'S BUILD SOMETHING</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="eyebrow mono">// 01_ABOUT</p>
+      <div class="about-grid">
+        <h2 class="section-title"><span class="grad">Summary</span></h2>
+        <div class="about-body">
+          <p>
+            Detail-oriented Computer Science student with hands-on experience
+            architecting data engineering pipelines, processing high-frequency
+            sensor streams, and orchestrating full-stack systems end to end.
+          </p>
+          <p>
+            Proven track record leveraging Python and agentic AI frameworks to
+            build user-centric applications — from real-time behavioral
+            classification models to spatial, ARKit-powered mobile tools.
+            Looking to bring rigorous CS fundamentals and a bias for scalable,
+            distributed systems to a strong engineering team.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num mono" data-count="92" data-suffix="%">0%</span>
+              <span class="stat-label">Classification accuracy achieved on real-time sensor data</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num mono" data-count="45" data-suffix="%">0%</span>
+              <span class="stat-label">Simulated retention lift from an adaptive recommendation engine</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num mono" data-count="30" data-suffix="%">0%</span>
+              <span class="stat-label">Inference latency reduction for mobile deployment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="section-inner">
+      <p class="eyebrow mono">// 02_EXPERIENCE</p>
+      <h2 class="section-title"><span class="grad">Field log</span></h2>
+
+      <ol class="timeline">
+
+        <li class="tl-item">
+          <div class="tl-time mono">MAR 2025 — PRESENT</div>
+          <div class="tl-body">
+            <h3>Research Intern</h3>
+            <p class="tl-org">Samsung PRISM · Chennai, India</p>
+            <ul>
+              <li>Processed volatile, high-frequency smartphone sensor streams to construct robust driving behavioral classification models.</li>
+              <li>Architected an end-to-end Python pipeline with OOP design patterns; engineered 35+ statistical time-series features with rigorous cross-validation.</li>
+              <li>Boosted classification accuracy by 22% (92% overall) and cut inference latency by 30% for real-time mobile deployment.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="tl-item">
+          <div class="tl-time mono">AUG 2025 — PRESENT</div>
+          <div class="tl-body">
+            <h3>iOS Developer Intern <span class="tl-tag">Apple Program</span></h3>
+            <p class="tl-org">Infosys · Chennai, India</p>
+            <ul>
+              <li>Designed core architecture for a large-scale Hospital Management System iOS app under high-load operational demands.</li>
+              <li>Built modular, service-oriented data flows for real-time multi-user workflows and core patient modules in Swift.</li>
+              <li>Deployed scalable scheduling and workflow modules while holding high-load efficiency and performance.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="tl-item">
+          <div class="tl-time mono">SEP 2025 — OCT 2025 / APR 2026 — PRESENT</div>
+          <div class="tl-body">
+            <h3>Web Development Intern</h3>
+            <p class="tl-org">Land2Air / Apskil International · Remote</p>
+            <ul>
+              <li>Resolved legacy web portal performance issues by optimizing cross-platform responsive layouts and integrating decoupled frontend layers with scalable backend services.</li>
+              <li>Built responsive UI components with HTML5, CSS3, JavaScript, jQuery, and Bootstrap 3.0; integrated REST APIs via AJAX/JSON.</li>
+              <li>Resolved 15+ critical rendering defects, lifting mobile usability scores by 18% and page performance by 28%.</li>
+            </ul>
+            <div class="tl-links">
+              <a href="https://dumbells.in" target="_blank" rel="noopener noreferrer" class="tl-link tl-link-green">dumbells.in</a>
+              <a href="https://land2air.ca" target="_blank" rel="noopener noreferrer" class="tl-link tl-link-green">land2air.ca</a>
+              <a href="https://apskil.com" target="_blank" rel="noopener noreferrer" class="tl-link tl-link-green">apskil.com</a>
+            </div>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <p class="eyebrow mono">// 03_PROJECTS</p>
+      <h2 class="section-title"><span class="grad">Builds</span></h2>
+
+      <div class="project-grid">
+
+        <article class="project-card tilt-card" data-project="drivesense">
+          <div class="project-visual" data-visual="pulse"></div>
+          <div class="project-info">
+            <p class="project-year mono">2025 — Present</p>
+            <h3>DriveSense</h3>
+            <p class="project-desc">A Python pipeline that turns raw, high-frequency smartphone sensor streams into real-time driving-behavior classifications.</p>
+            <ul class="project-facts">
+              <li>OOP pipeline with 35+ engineered time-series features and rigorous cross-validation</li>
+              <li>92% classification accuracy, 30% lower inference latency for mobile deployment</li>
+            </ul>
+            <div class="project-tags mono">
+              <span>Python</span><span>ML</span><span>Feature Engineering</span><span>Time-Series</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-project="knowmad">
+          <div class="project-visual" data-visual="network"></div>
+          <div class="project-info">
+            <p class="project-year mono">2025 — 2026</p>
+            <h3>Knowmad</h3>
+            <p class="project-desc">Full-stack AI skill roadmap platform mapping user data to personalized, adaptive learning paths — built to counter rigid, static curricula.</p>
+            <ul class="project-facts">
+              <li>Decoupled frontend communicating with a Python + agentic AI engine via RESTful endpoints</li>
+              <li>45% improvement in simulated user retention</li>
+            </ul>
+            <div class="project-tags mono">
+              <span>Python</span><span>Agentic AI</span><span>REST</span><span>React</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-project="envision">
+          <div class="project-visual" data-visual="scan"></div>
+          <div class="project-info">
+            <p class="project-year mono">2026</p>
+            <h3>EnVision</h3>
+            <p class="project-desc">3D room &amp; furniture scanner — a mobile spatial app that scans indoor spaces and visualizes furniture placement at accurate real-world scale.</p>
+            <ul class="project-facts">
+              <li>Integrated Apple RoomPlan + ARKit in Swift with structured MVC patterns and Firebase persistence</li>
+              <li>Optimized rendering pipeline for fast 3D asset loading and zero-latency tracking</li>
+            </ul>
+            <div class="project-tags mono">
+              <span>Swift</span><span>ARKit</span><span>RoomPlan</span><span>Firebase</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="next-block">
+        <p class="eyebrow mono small">// BUILDING NEXT</p>
+        <div class="next-grid">
+
+          <div class="next-card tilt-card">
+            <div class="next-top">
+              <span class="next-tag mono">CONCEPT</span>
+              <span class="status-dot"></span>
+            </div>
+            <h4>Cadence</h4>
+            <p>A SwiftUI iOS app that uses on-device ML to turn a few taps into a personalized habit &amp; workout plan — no server round-trip.</p>
+            <div class="project-tags mono"><span>Swift</span><span>SwiftUI</span><span>Core ML</span></div>
+          </div>
+
+          <div class="next-card tilt-card">
+            <div class="next-top">
+              <span class="next-tag mono">CONCEPT</span>
+              <span class="status-dot"></span>
+            </div>
+            <h4>SignalStack</h4>
+            <p>A Python microservice that watches live data streams and flags anomalies in plain language before they become real problems.</p>
+            <div class="project-tags mono"><span>Python</span><span>ML</span><span>FastAPI</span></div>
+          </div>
+
+          <div class="next-card tilt-card">
+            <div class="next-top">
+              <span class="next-tag mono">CONCEPT</span>
+              <span class="status-dot"></span>
+            </div>
+            <h4>Pocket Analyst</h4>
+            <p>A Swift mobile app pairing a lightweight Python backend to turn raw spending data into plain-language, AI-generated insights.</p>
+            <div class="project-tags mono"><span>Swift</span><span>Python</span><span>REST</span></div>
+          </div>
+
+          <div class="next-card tilt-card">
+            <div class="next-top">
+              <span class="next-tag mono">CONCEPT · N8N</span>
+              <span class="status-dot"></span>
+            </div>
+            <h4>FlowOps</h4>
+            <p>An n8n-powered automation layer that wires AI agents to no-code triggers — routing leads, syncing tools, and flagging what needs a human.</p>
+            <div class="project-tags mono"><span>n8n</span><span>Webhooks</span><span>Agentic AI</span></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="section-inner">
+      <p class="eyebrow mono">// 04_SKILLS</p>
+      <h2 class="section-title"><span class="grad">Stack</span></h2>
+
+      <div class="skills-layout">
+        <div class="skills-grid">
+          <div class="skill-group skill-group-featured">
+            <h4 class="mono">iOS / MOBILE — SWIFT</h4>
+            <p>Swift, SwiftUI &amp; UIKit, ARKit, RoomPlan, MVC/MVVM architecture, Firebase, Xcode, service-oriented mobile data flows</p>
+          </div>
+          <div class="skill-group">
+            <h4 class="mono">AI &amp; AGENTIC SYSTEMS</h4>
+            <p>Agentic AI, Python, ETL pipelines, feature engineering, OpenCV, data analysis</p>
+          </div>
+          <div class="skill-group">
+            <h4 class="mono">WEB DEVELOPMENT</h4>
+            <p>React, Node.js, Spring Boot, REST APIs, JavaScript, HTML5/CSS3, Bootstrap, AJAX/JSON</p>
+          </div>
+          <div class="skill-group">
+            <h4 class="mono">LANGUAGES &amp; CORE</h4>
+            <p>Python, Java 8+ (Streams, Lambdas, Multithreading), SQL, C++, JavaScript</p>
+          </div>
+        </div>
+
+        <div class="code-preview" aria-hidden="true">
+          <div class="code-preview-bar">
+            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+            <span class="code-preview-name mono">EnVision.swift</span>
+          </div>
+          <pre class="code-preview-body mono"><code><span class="c-kw">import</span> ARKit
+<span class="c-kw">import</span> RoomPlan
+
+<span class="c-kw">final class</span> <span class="c-type">ScanViewModel</span>: <span class="c-type">ObservableObject</span> {
+  <span class="c-kw">@Published var</span> capturedRoom: <span class="c-type">CapturedRoom</span>?
+
+  <span class="c-kw">func</span> <span class="c-fn">placeFurniture</span>(_ item: <span class="c-type">Furniture</span>) {
+    <span class="c-kw">let</span> anchor = worldTracking.anchor(for: item)
+    scene.addNode(item.node, at: anchor)
+    <span class="c-comment">// zero-latency tracking, real-world scale</span>
+  }
+}</code></pre>
+        </div>
+      </div>
+
+      <div class="edu-cert-grid">
+        <div class="edu-block">
+          <p class="eyebrow mono small">// 05_EDUCATION</p>
+          <h3>B.Tech, Computer Science Engineering</h3>
+          <p class="edu-meta">SRM Institute of Science and Technology · Graduation 2027 · CGPA 9.1 / 10.0</p>
+        </div>
+        <div class="cert-block">
+          <p class="eyebrow mono small">// CERTIFICATIONS &amp; AWARDS</p>
+          <ul>
+            <li>Samsung PRISM Research Recognition — selected for high-impact corporate R&amp;D program, 2025</li>
+            <li>Best IoT Automation Project Award — GUNI, for service-oriented architecture data-flow systems, 2025</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <div class="cta-strip">
+    <div class="cta-strip-inner">
+      <h3>Have a product idea, an app, or a site that needs building? <span class="grad">Let's talk.</span></h3>
+      <a href="#contact" class="btn btn-primary magnetic">Start a project →</a>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="section-inner">
+      <p class="eyebrow mono">// 06_CONTACT</p>
+      <h2 class="section-title big">Let's build<br/>something.</h2>
+      <div class="contact-row">
+        <a href="mailto:anushreedixit16@gmail.com" class="contact-link">anushreedixit16@gmail.com</a>
+      </div>
+      <div class="contact-links mono">
+        <a href="https://linkedin.com/in/anushree-dixit" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/anushree-dixit" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <span>+91-9098066011</span>
+        <span>Bengaluru, India</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer mono">
+    <span>© 2026 Anushree Dixit</span>
+    <span>Built with Three.js</span>
+  </footer>
+
+</main>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+  }
+}
+</script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
