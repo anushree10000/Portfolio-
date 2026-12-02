@@ -1,37 +1,21 @@
-# Anushree Dixit — Portfolio
+# Anushree Dixit, portfolio
 
-A static, zero-build portfolio site with a Three.js "scan" hero animation.
-No build step required — it's plain HTML/CSS/JS, so Vercel can deploy it as-is.
+Live at https://anushreedixit.vercel.app
 
-## Deploy to Vercel
+A single static page: no framework, no build step. Vercel serves it as-is.
 
-**Option A — drag & drop (fastest)**
-1. Go to https://vercel.com/new
-2. Drag this whole folder onto the page
-3. Deploy — done in under a minute
+- `index.html`: the whole site (inline CSS and JS; Three.js loads from unpkg for the hero point field)
+- `resume.pdf`: one-page résumé linked from the hero and top bar
 
-**Option B — Vercel CLI**
-```bash
-npm i -g vercel
-cd portfolio
-vercel
-```
-Follow the prompts (link/create a project, accept defaults — no build command needed).
+## Sections
 
-**Option C — GitHub**
-1. Push this folder to a new GitHub repo
-2. In Vercel: New Project → Import the repo
-3. Framework preset: "Other" — leave build command empty, output directory `.`
-4. Deploy
+1. Hero: interactive 3D point field, name, one-line summary, résumé link
+2. Experience: animated timeline and role cards
+3. Selected work: live charts built from each project's own benchmark and eval results
+4. How I got here: a scroll story from 2024 to now
+5. Contact
 
-## Editing content
+## Deploy
 
-- All copy lives in `index.html`
-- Colors/type/spacing tokens are at the top of `style.css` under `:root`
-- The hero 3D scene and scroll animations are in `main.js`
-
-## Notes
-
-- Fonts (Space Grotesk, Inter, IBM Plex Mono) load from Google Fonts
-- Three.js loads from an import map pointing at unpkg — no `npm install` needed
-- Respects `prefers-reduced-motion` for the hero assembly animation
+Push to `main`. If the Vercel project is linked to this repo, it redeploys automatically.
+Otherwise drag the folder onto https://vercel.com/new or run `vercel --prod` here.
